@@ -1,0 +1,14 @@
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/SmartCity.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/EmergencyDemo.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_1_road_network.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_2_intersections.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_3_geometry_strategy.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_4_vehicle_factory.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_5_complete_simulation.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/test_6_emergency_vehicles.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/edit_cache.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/list_install_components.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/install.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/install/local.dir
+C:/Users/Lenovo/Desktop/Traffic-Core-main/build/CMakeFiles/install/strip.dir

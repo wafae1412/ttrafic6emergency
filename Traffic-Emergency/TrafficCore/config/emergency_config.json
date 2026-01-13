@@ -1,0 +1,139 @@
+{
+  "emergency_system": {
+    "auto_dispatch": false,
+    "emergency_spawn_rate": 0.5,
+    "max_response_time": 300.0,
+    "stations": [
+      {
+        "type": "ambulance",
+        "location": {
+          "x": -200.0,
+          "y": 0.0,
+          "z": -200.0
+        },
+        "available_vehicles": 3,
+        "response_radius": 500.0,
+        "name": "Central Hospital"
+      },
+      {
+        "type": "fire_truck",
+        "location": {
+          "x": 200.0,
+          "y": 0.0,
+          "z": 200.0
+        },
+        "available_vehicles": 2,
+        "response_radius": 600.0,
+        "name": "Fire Station 1"
+      },
+      {
+        "type": "police_car",
+        "location": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -300.0
+        },
+        "available_vehicles": 4,
+        "response_radius": 400.0,
+        "name": "Police Headquarters"
+      }
+    ],
+    "vehicle_configs": {
+      "ambulance": {
+        "max_speed": 22.0,
+        "acceleration": 2.5,
+        "priority": "critical",
+        "light_color": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "siren_range": 120.0,
+        "model_path": "assets/models/ambulance.glb"
+      },
+      "fire_truck": {
+        "max_speed": 18.0,
+        "acceleration": 1.8,
+        "priority": "high",
+        "light_color": {
+          "r": 255,
+          "g": 100,
+          "b": 0,
+          "a": 255
+        },
+        "siren_range": 150.0,
+        "model_path": "assets/models/fire_truck.glb"
+      },
+      "police_car": {
+        "max_speed": 28.0,
+        "acceleration": 3.5,
+        "priority": "medium",
+        "light_color": {
+          "r": 0,
+          "g": 0,
+          "b": 255,
+          "a": 255
+        },
+        "siren_range": 100.0,
+        "model_path": "assets/models/police_car.glb"
+      }
+    },
+    "traffic_light_timing": {
+      "red_duration": 30.0,
+      "yellow_duration": 3.0,
+      "green_duration": 25.0,
+      "emergency_preemption_clearance": 5.0
+    },
+    "scenarios": [
+      {
+        "name": "hospital_transport",
+        "description": "Ambulance transports patient to hospital",
+        "vehicle_type": "ambulance",
+        "priority": "critical",
+        "origin": {
+          "x": 500.0,
+          "y": 0.0,
+          "z": -200.0
+        },
+        "destination": {
+          "x": -200.0,
+          "y": 0.0,
+          "z": -200.0
+        }
+      },
+      {
+        "name": "building_fire",
+        "description": "Fire truck responds to building fire",
+        "vehicle_type": "fire_truck",
+        "priority": "high",
+        "origin": {
+          "x": 200.0,
+          "y": 0.0,
+          "z": 200.0
+        },
+        "destination": {
+          "x": 350.0,
+          "y": 0.0,
+          "z": -450.0
+        }
+      },
+      {
+        "name": "police_pursuit",
+        "description": "Police car in high-speed pursuit",
+        "vehicle_type": "police_car",
+        "priority": "high",
+        "origin": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -300.0
+        },
+        "destination": {
+          "x": 700.0,
+          "y": 0.0,
+          "z": -450.0
+        }
+      }
+    ]
+  }
+}
